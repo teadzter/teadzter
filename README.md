@@ -1,9 +1,9 @@
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=s7ri&color=EDD196&label=losers" > <br>
+<img src="https://komarev.com/ghpvc/?username=s7ri&color=aba1c6&label=losers" > <br>
 </div>  
 
 <div align="center">
-<img src="https://files.catbox.moe/44tlsx.jpeg" > <br>
+<img src="https://files.catbox.moe/ywndij.jpeg" > <br>
 </div>  
 
 
