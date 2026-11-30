@@ -2,15 +2,6 @@
 <img src="https://komarev.com/ghpvc/?username=s7ri&color=aba1c6&label=losers" > <br>
 </div>  
 
-<div align="center">
-<img src="https://files.catbox.moe/ywndij.jpeg" > <br>
-</div>  
-
-<div align="center">
-<img src="https://files.catbox.moe/uhq0wk.jpeg" > <br>
-</div>  
-
-
 
 
 
