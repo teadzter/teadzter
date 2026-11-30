@@ -2,6 +2,21 @@
 <img src="https://komarev.com/ghpvc/?username=s7ri&color=aba1c6&label=losers" > <br>
 </div>  
 
+<p align="center">
+  <img src="https://files.catbox.moe/z3iynw.jpeg" width="450">
+</p>
+
+<p align="center">
+  <a href="https://bloodi.straw.page">straw</a> &nbsp;
+  <a href="https://kirigiri.atabook.org">新book </a> &nbsp;
+  <a href="https://colormytree.me/2026/01JEZVT43VRJ0BAAWVVZTD2HDA">color 🎄 </a>
+</p>
+
+
+
+
+
+
 
 
 
