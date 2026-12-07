@@ -1,5 +1,6 @@
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=s7ri&color=e66667&label=losers" > <br>
+<img src="https://komarev.com/ghpvc/?username=s7ri&color=e66667&label=losers" > 
+ <br>
 </div>  
 
 <table border="1" align="center">
@@ -21,7 +22,9 @@
 </tr>
 </table>
 
-
+<div align="center">
+<img src="https://files.catbox.moe/84mfhl.webp" width="200"> <br>
+</div>
 
 
 
