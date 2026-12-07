@@ -1,22 +1,25 @@
-a<div align="center">
-<img src="https://komarev.com/ghpvc/?username=s7ri&color=aba1c6&label=losers" > <br>
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=s7ri&color=e66667&label=losers" > <br>
 </div>  
 
-<p align="center">
-  <img src="https://files.catbox.moe/z3iynw.jpeg" width="450">
-</p>
+<table border="1" align="center">
+<tr>
+<td align="center" width="200">
 
-<p align="center">
-  <a href="https://bloodi.straw.page">straw</a> &nbsp;
-  <a href="https://kykenny.straw.page">straw 2</a> &nbsp;
-  <a href="https://kirigiri.atabook.org">新book </a> &nbsp;
-  <a href="https://colormytree.me/2026/01JEZVT43VRJ0BAAWVVZTD2HDA">color 🎄 </a>
-</p>
-
-
-
+&nbsp; ira 𓈒 jay &nbsp; 𝄞 &nbsp; he/they<br>
+<a href="https://bloodi.straw.page">01</a> &nbsp;
+  <a href="https://kykenny.straw.page">02</a> &nbsp;
+  color
+  <a href="https://colormytree.me/2026/01JEZVT43VRJ0BAAWVVZTD2HDA">🎄</a> &nbsp; <br>
+  sign &nbsp;
+   <a href="https://kirigiri.atabook.org">新book </a>
 
 
+<img src="https://files.catbox.moe/mhpymn.png" width="300">
+
+</td>
+</tr>
+</table>
 
 
 
