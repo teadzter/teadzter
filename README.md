@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=s7ri&color=e66667&label=losers" > 
+<img src="https://komarev.com/ghpvc/?username=s7ri&color=dfd5cc&label=losers" > 
  <br>
 </div>  
 
@@ -15,16 +15,16 @@
   sign &nbsp;
    <a href="https://kirigiri.atabook.org">新book </a>
 
-
-<img src="https://files.catbox.moe/mhpymn.png" width="300">
+<img src="https://files.catbox.moe/tgc7kf.png" width="300">
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-<img src="https://files.catbox.moe/84mfhl.webp" width="200"> <br>
-</div>
+
+
+
+
 
 
 
