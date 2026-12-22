@@ -7,7 +7,7 @@
 <tr>
 <td align="center" width="200">
 
-&nbsp; ira 𓈒 jay &nbsp; 𝄞 &nbsp; he/they<br>
+&nbsp; ira 𓈒 jay &nbsp; 𝄞 &nbsp; he/him<br>
 <a href="https://bloodi.straw.page">01</a> &nbsp;
   <a href="https://kykenny.straw.page">02</a> &nbsp;
   color
