@@ -7,13 +7,7 @@
 <tr>
 <td align="center" width="200">
 
-&nbsp; ira 𓈒 jay &nbsp; 𝄞 &nbsp; he/him<br>
-<a href="https://bloodi.straw.page">01</a> &nbsp;
-  <a href="https://kykenny.straw.page">02</a> &nbsp;
-  color
-  <a href="https://colormytree.me/2026/01JEZVT43VRJ0BAAWVVZTD2HDA">🎄</a> &nbsp; <br>
-  sign &nbsp;
-   <a href="https://kirigiri.atabook.org">新book </a>
+
 
 <img src="https://files.catbox.moe/tgc7kf.png" width="300">
 
